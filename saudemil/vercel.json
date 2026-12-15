@@ -1,0 +1,4 @@
+{
+  "buildCommand": "base64 -d favicon.png.b64 > favicon.png && base64 -d og.jpg.b64 > og.jpg",
+  "outputDirectory": "."
+}
