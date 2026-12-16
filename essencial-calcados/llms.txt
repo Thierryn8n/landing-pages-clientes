@@ -1,0 +1,19 @@
+# Essencial Calçados
+
+> Loja de calçados e bolsas no Bom Jardim, Fortaleza.
+
+## Sobre
+Loja de calçados e bolsas no Bom Jardim, Fortaleza.
+
+## Serviços
+Calçados femininos, bolsas, linha infantil e masculino.
+
+## Contato
+- Endereço: Av. Oscar Araripe, 1996, Loja 02 — Bom Jardim, Fortaleza/CE
+- WhatsApp: (85) 98127-9226 (https://wa.me/5585981279226)
+- Instagram: https://www.instagram.com/essencial_calcados_/
+- Site: https://landing-essencial-calcados.vercel.app/
+
+## Links
+- [Página inicial](https://landing-essencial-calcados.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585981279226): canal direto para agendar, pedir orçamento ou tirar dúvidas.
