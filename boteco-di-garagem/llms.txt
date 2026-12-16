@@ -1,0 +1,19 @@
+# Boteco Di Garagem Original
+
+> Restaurante no Parque Santa Rosa, Fortaleza, com almoço self-service por R$ 20 e suco grátis no presencial.
+
+## Sobre
+Restaurante no Parque Santa Rosa, Fortaleza, com almoço self-service por R$ 20 e suco grátis no presencial.
+
+## Serviços
+Almoço self-service, feijoada e carne de sol.
+
+## Contato
+- Endereço: Rua Getúlio Vargas, 1713 — Parque Santa Rosa, Fortaleza/CE
+- WhatsApp: (85) 98534-5149 (https://wa.me/5585985345149)
+- Instagram: https://www.instagram.com/botecodigaragemoriginal/
+- Site: https://landing-boteco-di-garagem.vercel.app/
+
+## Links
+- [Página inicial](https://landing-boteco-di-garagem.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585985345149): canal direto para agendar, pedir orçamento ou tirar dúvidas.
