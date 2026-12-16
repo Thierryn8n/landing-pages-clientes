@@ -1,0 +1,19 @@
+# Clínica SaúdeMil
+
+> Clínica popular no Parque Santa Rosa, Fortaleza, com consultas e exames a preços populares. Avaliação 5,0 no Google (16 avaliações).
+
+## Sobre
+Clínica popular no Parque Santa Rosa, Fortaleza, com consultas e exames a preços populares. Avaliação 5,0 no Google (16 avaliações).
+
+## Serviços
+Consultas, dermatologia, ultrassonografia, odontologia e exames laboratoriais.
+
+## Contato
+- Endereço: Rua Cônego de Castro, 5602 — Parque Santa Rosa, Fortaleza/CE
+- WhatsApp: (85) 99431-8513 (https://wa.me/5585994318513)
+- Instagram: https://www.instagram.com/clinicasaudemil/
+- Site: https://landing-saudemil.vercel.app/
+
+## Links
+- [Página inicial](https://landing-saudemil.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585994318513): canal direto para agendar, pedir orçamento ou tirar dúvidas.
