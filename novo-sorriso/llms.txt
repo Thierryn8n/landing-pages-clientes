@@ -1,0 +1,19 @@
+# Novo Sorriso — Consultório Odontológico
+
+> Consultório odontológico no Bom Jardim, Fortaleza, com mais de 15 especialidades. Avaliação 4,9 no Google (271 avaliações).
+
+## Sobre
+Consultório odontológico no Bom Jardim, Fortaleza, com mais de 15 especialidades. Avaliação 4,9 no Google (271 avaliações).
+
+## Serviços
+Implantes, clareamento, aparelho ortodôntico, lentes e mais de 15 especialidades odontológicas.
+
+## Contato
+- Endereço: Av. Oscar Araripe, 2359 — Bom Jardim, Fortaleza/CE
+- WhatsApp: (85) 99602-7786 (https://wa.me/5585996027786)
+- Instagram: https://www.instagram.com/novosorrisoodt/
+- Site: https://landing-novo-sorriso.vercel.app/
+
+## Links
+- [Página inicial](https://landing-novo-sorriso.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585996027786): canal direto para agendar, pedir orçamento ou tirar dúvidas.
