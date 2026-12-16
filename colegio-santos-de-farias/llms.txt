@@ -1,0 +1,19 @@
+# Colégio Santos de Farias
+
+> Escola no Parque Santa Rosa, Fortaleza, do Infantil 1 ao Fundamental 2.
+
+## Sobre
+Escola no Parque Santa Rosa, Fortaleza, do Infantil 1 ao Fundamental 2.
+
+## Serviços
+Educação Infantil e Ensino Fundamental 1 e 2; ballet, karatê, futsal e vôlei.
+
+## Contato
+- Endereço: Rua Antônio Monteiro, 489 — Parque Santa Rosa, Fortaleza/CE
+- WhatsApp: (85) 98855-4685 (https://wa.me/5585988554685)
+- Instagram: https://www.instagram.com/colegiosantosdefarias_oficial/
+- Site: https://landing-colegio-santos-de-farias.vercel.app/
+
+## Links
+- [Página inicial](https://landing-colegio-santos-de-farias.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585988554685): canal direto para agendar, pedir orçamento ou tirar dúvidas.
