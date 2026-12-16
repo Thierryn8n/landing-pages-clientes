@@ -1,0 +1,19 @@
+# Barbearia Gratos
+
+> Barbearia no Bom Jardim, Fortaleza. Corte com técnica, atitude e propósito.
+
+## Sobre
+Barbearia no Bom Jardim, Fortaleza. Corte com técnica, atitude e propósito.
+
+## Serviços
+Cortes de cabelo e barba com agendamento pelo WhatsApp.
+
+## Contato
+- Endereço: Av. Urucutuba, 1560-A — Bom Jardim, Fortaleza/CE
+- WhatsApp: (85) 99119-2012 (https://wa.me/5585991192012)
+- Instagram: https://www.instagram.com/barbeariagratos/
+- Site: https://landing-barbearia-gratos.vercel.app/
+
+## Links
+- [Página inicial](https://landing-barbearia-gratos.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585991192012): canal direto para agendar, pedir orçamento ou tirar dúvidas.
