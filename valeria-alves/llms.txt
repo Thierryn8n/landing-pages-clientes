@@ -1,0 +1,19 @@
+# Valéria Alves Estética
+
+> Estética avançada no Bom Jardim, Fortaleza.
+
+## Sobre
+Estética avançada no Bom Jardim, Fortaleza.
+
+## Serviços
+Remoção de sinal sem injeção, limpeza de pele ADCOS, lobuloplastia não cirúrgica e microagulhamento.
+
+## Contato
+- Endereço: Rua Zacarias Florindo, 886 — Bom Jardim, Fortaleza/CE
+- WhatsApp: (85) 98973-3380 (https://wa.me/5585989733380)
+- Instagram: https://www.instagram.com/valeriaalvesesteticaa/
+- Site: https://landing-valeria-alves.vercel.app/
+
+## Links
+- [Página inicial](https://landing-valeria-alves.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585989733380): canal direto para agendar, pedir orçamento ou tirar dúvidas.
