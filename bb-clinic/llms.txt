@@ -1,0 +1,19 @@
+# B&B Clinic Odontologia Especializada
+
+> Clínica odontológica especializada na Granja Lisboa, Fortaleza, com 3 consultórios e espaço infantil.
+
+## Sobre
+Clínica odontológica especializada na Granja Lisboa, Fortaleza, com 3 consultórios e espaço infantil.
+
+## Serviços
+Prótese, ortodontia aos sábados, raio-X periapical e odontologia especializada.
+
+## Contato
+- Endereço: Av. Oscar Araripe, 2486 — Granja Lisboa, Fortaleza/CE
+- WhatsApp: (85) 99219-5676 (https://wa.me/5585992195676)
+- Instagram: https://www.instagram.com/bbclinic.odonto/
+- Site: https://landing-bb-clinic.vercel.app/
+
+## Links
+- [Página inicial](https://landing-bb-clinic.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585992195676): canal direto para agendar, pedir orçamento ou tirar dúvidas.
