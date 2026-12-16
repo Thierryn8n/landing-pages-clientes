@@ -1,0 +1,19 @@
+# Kelma Terceiro Confeitaria Artesanal
+
+> Confeitaria artesanal na Granja Lisboa, Fortaleza, há 6 anos adoçando momentos.
+
+## Sobre
+Confeitaria artesanal na Granja Lisboa, Fortaleza, há 6 anos adoçando momentos.
+
+## Serviços
+Bolos, brownies e cookies por encomenda.
+
+## Contato
+- Endereço: Rua Oscar França, 3170 — Granja Lisboa, Fortaleza/CE
+- WhatsApp: (85) 98627-8087 (https://wa.me/5585986278087)
+- Instagram: https://www.instagram.com/kelmaterceiroconfeitaria/
+- Site: https://landing-kelma-terceiro.vercel.app/
+
+## Links
+- [Página inicial](https://landing-kelma-terceiro.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585986278087): canal direto para agendar, pedir orçamento ou tirar dúvidas.
