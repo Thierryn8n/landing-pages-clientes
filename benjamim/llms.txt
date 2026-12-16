@@ -1,0 +1,19 @@
+# Clínica Benjamim Matriz
+
+> Clínica odontológica no Bom Jardim, Fortaleza. Atende Bradesco Dental e OdontoPrev.
+
+## Sobre
+Clínica odontológica no Bom Jardim, Fortaleza. Atende Bradesco Dental e OdontoPrev.
+
+## Serviços
+Odontologia geral e especialidades; convênios Bradesco Dental e OdontoPrev.
+
+## Contato
+- Endereço: Rua Coronel João Correia, 810 — Bom Jardim, Fortaleza/CE
+- WhatsApp: (85) 98785-3502 (https://wa.me/5585987853502)
+- Instagram: https://www.instagram.com/clinicabenjamim_matriz/
+- Site: https://landing-benjamim.vercel.app/
+
+## Links
+- [Página inicial](https://landing-benjamim.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585987853502): canal direto para agendar, pedir orçamento ou tirar dúvidas.
