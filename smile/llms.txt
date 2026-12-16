@@ -1,0 +1,19 @@
+# Smile Odontologia
+
+> Clínica odontológica no Bom Jardim, Fortaleza. Avaliação 5,0 no Google (77 avaliações).
+
+## Sobre
+Clínica odontológica no Bom Jardim, Fortaleza. Avaliação 5,0 no Google (77 avaliações).
+
+## Serviços
+Avaliação, clareamento, implantes, aparelho ortodôntico e tratamentos odontológicos.
+
+## Contato
+- Endereço: Av. Oscar Araripe, 2076 — Bom Jardim, Fortaleza/CE
+- WhatsApp: (85) 98987-2758 (https://wa.me/5585989872758)
+- Instagram: https://www.instagram.com/smileodontologiabj/
+- Site: https://landing-smile.vercel.app/
+
+## Links
+- [Página inicial](https://landing-smile.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585989872758): canal direto para agendar, pedir orçamento ou tirar dúvidas.
