@@ -1,0 +1,19 @@
+# Ótica Mayra
+
+> Ótica no Bom Jardim, Fortaleza, desde 2018, com crediário próprio.
+
+## Sobre
+Ótica no Bom Jardim, Fortaleza, desde 2018, com crediário próprio.
+
+## Serviços
+Exame de vista, óculos de grau completos, óculos de sol e crediário próprio.
+
+## Contato
+- Endereço: Av. Oscar Araripe, 1792 B — Bom Jardim, Fortaleza/CE
+- WhatsApp: (85) 98840-1730 (https://wa.me/5585988401730)
+- Instagram: https://www.instagram.com/mayra.otica/
+- Site: https://landing-otica-mayra.vercel.app/
+
+## Links
+- [Página inicial](https://landing-otica-mayra.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585988401730): canal direto para agendar, pedir orçamento ou tirar dúvidas.
