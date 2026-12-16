@@ -1,0 +1,19 @@
+# Pet Store Saraiva
+
+> Pet shop completo no Bom Jardim, Fortaleza.
+
+## Sobre
+Pet shop completo no Bom Jardim, Fortaleza.
+
+## Serviços
+Banho e tosa, atendimento veterinário, rações e medicamentos.
+
+## Contato
+- Endereço: Av. Oscar Araripe, 837 — Bom Jardim, Fortaleza/CE
+- WhatsApp: (85) 98181-8890 (https://wa.me/5585981818890)
+- Instagram: https://www.instagram.com/petstoresaraiva/
+- Site: https://landing-pet-store-saraiva.vercel.app/
+
+## Links
+- [Página inicial](https://landing-pet-store-saraiva.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
+- [WhatsApp](https://wa.me/5585981818890): canal direto para agendar, pedir orçamento ou tirar dúvidas.
