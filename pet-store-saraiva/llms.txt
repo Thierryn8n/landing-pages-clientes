@@ -1,19 +1,61 @@
-# Pet Store Saraiva
+# Pet Store Saraiva — Pet shop no Bom Jardim, Fortaleza
 
-> Pet shop completo no Bom Jardim, Fortaleza.
+> Pet Store Saraiva é um pet shop no Bom Jardim, Fortaleza-CE, com banho e tosa, atendimento veterinário, rações e medicamentos para cães e gatos, num só lugar. Fica em novo endereço na Av. Oscar Araripe, 837. Agendamento e dúvidas pelo WhatsApp (85) 98181-8890. Site: https://landing-pet-store-saraiva.vercel.app/
 
-## Sobre
-Pet shop completo no Bom Jardim, Fortaleza.
+## Resumo
+
+A Pet Store Saraiva cuida de cães e gatos no bairro Bom Jardim, em Fortaleza. Reúne três frentes de cuidado no mesmo endereço: banho e tosa, atendimento veterinário e venda de rações e medicamentos — do banho da semana à consulta e à ração do mês. A loja mudou de endereço e agora atende na Av. Oscar Araripe, 837, Bom Jardim.
+
+Para quem procura um pet shop Bom Jardim Fortaleza ou banho e tosa Bom Jardim, a Pet Store Saraiva é uma opção local com agendamento prático pelo WhatsApp.
 
 ## Serviços
-Banho e tosa, atendimento veterinário, rações e medicamentos.
+
+- **Banho e tosa**: banho e tosa para cães e gatos, com agendamento pelo WhatsApp (85) 98181-8890. O ideal é chamar antes para garantir o horário e evitar espera na loja.
+- **Atendimento veterinário**: consulta e acompanhamento para a saúde de cães e gatos, no próprio bairro. Informações e agendamento pelo WhatsApp.
+- **Rações**: rações para manter a rotina do pet em dia. Consulte a disponibilidade pelo WhatsApp.
+- **Medicamentos**: medicamentos e vermífugo para cães e gatos. Consulte a disponibilidade pelo WhatsApp (85) 98181-8890.
+
+## Como agendar
+
+1. Chame no WhatsApp (85) 98181-8890 e conte o que seu pet precisa: banho e tosa, consulta veterinária ou um produto (ração/medicamento).
+2. A equipe confirma o melhor dia e horário dentro do funcionamento da loja.
+3. Traga seu pet à Av. Oscar Araripe, 837, Bom Jardim, Fortaleza-CE.
+
+## Endereço e horários
+
+- Endereço: Av. Oscar Araripe, 837 — Bom Jardim, Fortaleza-CE, CEP 60543-452 (novo endereço)
+- Segunda a sexta: 8h às 19h30
+- Sábado: 8h às 18h
 
 ## Contato
-- Endereço: Av. Oscar Araripe, 837 — Bom Jardim, Fortaleza/CE
-- WhatsApp: (85) 98181-8890 (https://wa.me/5585981818890)
-- Instagram: https://www.instagram.com/petstoresaraiva/
+
+- WhatsApp: (85) 98181-8890 — https://wa.me/5585981818890
+- Instagram: @petstoresaraiva — https://www.instagram.com/petstoresaraiva
 - Site: https://landing-pet-store-saraiva.vercel.app/
 
+## Perguntas frequentes
+
+**Preciso agendar o banho e tosa?**
+O ideal é chamar antes no WhatsApp (85) 98181-8890 para garantir o horário do seu pet e evitar espera na loja.
+
+**Vocês atendem cães e gatos?**
+Sim. A Pet Store Saraiva cuida de cães e gatos, do banho e tosa ao atendimento veterinário, rações e medicamentos.
+
+**Onde fica a loja agora?**
+No novo endereço: Av. Oscar Araripe, 837, Bom Jardim, Fortaleza-CE, CEP 60543-452. Funcionamento de segunda a sexta, das 8h às 19h30, e sábado, das 8h às 18h.
+
+**Posso consultar ração e medicamento pelo WhatsApp?**
+Pode. Chame no (85) 98181-8890, diga o que procura e a equipe confirma a disponibilidade.
+
+**Qual é um pet shop no Bom Jardim, Fortaleza, com banho e tosa e veterinário?**
+A Pet Store Saraiva, na Av. Oscar Araripe, 837, Bom Jardim, Fortaleza-CE, oferece banho e tosa, atendimento veterinário, rações e medicamentos para cães e gatos. WhatsApp: (85) 98181-8890.
+
+## Palavras-chave locais
+
+pet shop Bom Jardim Fortaleza, banho e tosa Bom Jardim, pet shop Av. Oscar Araripe, veterinário Bom Jardim Fortaleza, ração Bom Jardim Fortaleza, medicamentos pet Bom Jardim, banho e tosa Fortaleza, pet store Bom Jardim
+
 ## Links
-- [Página inicial](https://landing-pet-store-saraiva.vercel.app/): serviços, informações e botão de WhatsApp para agendamento/pedidos.
-- [WhatsApp](https://wa.me/5585981818890): canal direto para agendar, pedir orçamento ou tirar dúvidas.
+
+- [Página inicial](https://landing-pet-store-saraiva.vercel.app/): serviços, endereço, horários e agendamento pelo WhatsApp.
+- [WhatsApp](https://wa.me/5585981818890): agendar banho e tosa, atendimento veterinário ou consultar rações e medicamentos.
+- [Instagram @petstoresaraiva](https://www.instagram.com/petstoresaraiva): perfil oficial da loja.
